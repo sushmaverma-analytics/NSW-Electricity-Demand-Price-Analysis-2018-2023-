@@ -78,6 +78,8 @@ Added year, month, hour, weekday, is_weekend and season (southern-hemisphere sea
 - Year-wise summary matrix
 - Year range and month slicers
 <img width="1042" height="612" alt="Screenshot 2026-12-12 214946" src="https://github.com/user-attachments/assets/950fd504-8ec1-41d4-a153-bc17b2e537f6" />
+<img width="956" height="597" alt="Screenshot 2026-12-12 215009" src="https://github.com/user-attachments/assets/34fa267c-fab4-4e4e-9552-1ed07ed1d073" />
+
 
 #  Key Insights
 - |Metric         |Value|
